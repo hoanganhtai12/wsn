@@ -1,0 +1,15 @@
+# STM32CubeIDE build
+Debug/
+Release/
+.settings/
+
+# Altium generated
+History/
+__Previews/
+Project Logs for */
+GeneratedOutputs/
+Outputs/
+*.tmp
+*.bak
+*.log
+*.DsnWrk
